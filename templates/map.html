@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa - RutaSegura</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <div class="map-sidebar">
+        <div class="search-box">
+            <span class="material-icons search-icon">search</span>
+            <input type="text" placeholder="Buscar destino seguro...">
+            <span class="material-icons search-action">directions</span>
+        </div>
+
+        <div class="route-card">
+            <div class="route-header">
+                <div class="transport-mode active">
+                    <span class="material-icons">pedal_bike</span>
+                    <span>4 min</span>
+                </div>
+                <div class="transport-mode">
+                    <span class="material-icons">directions_walk</span>
+                    <span>12 min</span>
+                </div>
+            </div>
+            <div class="route-details">
+                <h3>Ruta sugerida: P.º de Los Laureles</h3>
+                <p class="badge-safe">✅ Alta visibilidad</p>
+                <p class="details-text">La ruta más rápida y con carril confinado.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/map_logic.js') }}"></script>
+</body>
+</html>
